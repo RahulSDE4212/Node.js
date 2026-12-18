@@ -1,0 +1,12 @@
+{
+  "name": "filesystem-todo-cli",
+  "version": "1.0.0",
+  "description": "A filesystem-based todo list CLI",
+  "main": "index.js",
+  "bin": {
+    "todo": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}
