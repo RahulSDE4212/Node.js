@@ -1,0 +1,12 @@
+{
+  "name": "word-count-cli",
+  "version": "1.0.0",
+  "description": "Count the words in a text file",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  }
+}
